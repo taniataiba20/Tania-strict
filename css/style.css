@@ -1,0 +1,359 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+a, a:hover{
+    text-decoration: none;
+}
+body{
+    font-size: 14px;
+    line-height: 24px;
+}
+h1,h2,h3,h4,h5,h6{
+  font-family: 'Lato', Times, serif;
+}
+li{
+    list-style-type: none;
+    display: inline-block;
+}
+/*Global CSS start Here*/
+.container{
+    width: 1160px;
+    margin: 0 auto;
+}
+.row{
+    width: 100%;
+    float: left;
+}
+.col-md-6{
+    width: 50%;
+    float: left;
+}
+.col-md-12{
+    width: 100%;
+    float: left;
+}
+.col-md-4{
+    width: 33.33%;
+    float: left;
+}
+/*Global CSS End Here */
+
+/* Header -Section CSS Start Here*/
+.header-section{
+    width: 100%;
+    float: left;
+    background-color: #f6f9f9;
+} 
+.header-section .logo{
+    padding: 15px 0 ;
+}
+.nav{
+    padding: 24px 0;
+    text-align: right;
+}
+.header-section .nav ul li{
+    margin: 25px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #000;
+    text-transform: uppercase;
+}
+.header-section .nav ul li a{
+    color: #000;
+    transition: 1s;
+}
+.header-section .nav ul li a:hover{
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid #15a4fa;
+  
+}
+/*header-section CSS End Here*/
+/* banner-section CSS End Here*/
+.banner-section{
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+    background: url(../img/Banner.png) center top no-repeat;
+    background-size: cover;
+}
+.banner-section .banner-inner{
+    padding: 80px 0;
+    text-align: center;
+}
+.banner-section .banner-inner h1{
+    font-size: 80px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 100px;
+    text-transform: uppercase;
+   /* margin-bottom: 20px; */
+}
+.banner-section .banner-inner p{
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    line-height: 24px;
+   margin-bottom: 60px;
+}
+.divider{
+    width:40%;
+    height: 2px;
+    margin: 25px auto;
+    background: #15a4fa;
+    border: none;
+}
+.banner-section .banner-inner .btn-info{
+    border: 1px solid #15a4fa;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    padding: 10px 25px;
+    color: #fff;
+    background: transparent;
+    border-radius: 2px;
+    transition: 1s;
+    display: inline-block;
+    text-transform: capitalize;
+}
+.banner-section .banner-inner .btu-info:hover{
+    background: #15a4fa;
+    color:  #fff;
+    font-size:18px;
+    border: 1px solid #15a4fa;
+}
+.banner-section .banner-inner .icon{
+    padding: 80px 0 40px;
+    margin-top: 80px;
+}
+/* banner-scetion CSS End Here */
+
+
+/* Simple-Section CSS start Here*/
+.simple-section{
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+    background: #f6f9f9;
+}
+.simple-section .simple-inner{
+    text-align: center;
+}
+.simple-section .simple-inner h1{
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 50px;
+    color: #000;
+    margin-bottom: 20px;
+}
+.simple-section .simple-inner p{
+    font-size: 18px;
+    line-height: 24px;
+    color: #999;
+    font-weight: 400;
+}
+
+/* Simple-Section CSS End Here*/
+/* Feature Section CSS Start Here */
+.feature-section{
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+
+}
+
+.feature-inner{
+    text-align: center;
+
+}
+.feature-inner img{
+    margin-bottom: 20px;
+}
+.feature-inner h3{
+    font-size: 22px;
+    color:#000;
+    margin-bottom: 15px;
+}
+.feature-inner p{
+    font-size: 14px;
+    color: #999;
+}
+
+/* Feature Section CSS End Here */
+
+/*portfolio-section css start here*/
+.portfolio-section{
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+  background: #f6f9f9;
+}
+.portfolio-section .title{
+    width: 100%;
+    float: left;
+    text-align: center;
+    padding-bottom: 60px;
+    }
+    .portfolio-section .title h1{
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 50px;
+        color: #000;
+        margin-bottom: 15px;
+    }
+      .portfolio-section .title p{
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #999;
+
+      }
+      .gap{
+        margin-top: 15px;
+      }
+      .portfolio-inner{
+        position:relative ;
+      }
+      .port-hover{
+        width:93.5%;
+        height:97.5%;
+        top: 0;
+        left: 0;
+        position: absolute;
+        background: rgb(25, 156,  235, 0.8);
+        display: none;
+     
+      }
+      .inner-icon{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+      }
+      .portfolio-inner:hover .port-hover{
+        display: block;
+      }
+      .port-hover a{
+        margin: 0 5px;
+      }
+
+
+/*portfolio-section css end here*/
+/*stay-section css start here*/
+.stay-section{
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+    background:url("../img/Stay.png") center top no-repeat;
+    background-size: cover;
+}
+.stay-section .title{
+    text-align: center;
+    padding-bottom: 50px;
+
+}
+.stay-section .title h1{
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 52px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+.stay-section .title p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #999;
+}
+.main-form{
+    width: 55%;
+    margin: 0 auto;
+}
+.form-group{
+    margin: 10px 0;
+}
+.form-control{
+    width: 95%;
+    padding: 12px;
+    background: transparent;
+    border: 2px solid #999;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #fff;
+}
+.col-md-8{
+    width: 66.67%;
+    float: left;
+}
+span{
+    color: #fff;
+    font-size: 16px;
+    margin: 10px;
+}
+.btn-primary{
+    background: transparent;
+    padding: 10px 25px;
+    font-size: 16px;
+    color: #fff;
+    border: 1px solid #15a4fa;
+    border-radius: 2px;
+    transition: 1s;
+}
+.btn-primary:hover{
+    background: #15a4fa;
+    color: #fff;
+}
+.text-right{
+    text-align: right;
+}
+/*stay-section css end here*/
+/* Footer section start here */
+.footer-section{
+    width: 100%;
+    float: left;
+    padding: 15px 0px;
+    background: #f6f9f9;
+}
+.footer-section p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #999;
+
+}
+.social-icon{
+    text-align: right;
+    
+}
+.social-icon ul li a{
+    width: 40px;
+    height: 40px;
+    background-color: #15a4fa;
+    font-size: 16px;
+    color:#fff;
+    padding: 5px;
+    border: 1px solid #15a4fa ;
+    border-radius: 2px;
+    transition:1s;
+
+}
+.social-icon ul li a:hover{
+color: #15a4fa;
+background:#fff ;
+
+}
+/* Footer section start here */
+/* slider-section */
+.slider-section{
+    width: 100px;
+    float: left;
+}
+
+
+
+
+    
+    
+
